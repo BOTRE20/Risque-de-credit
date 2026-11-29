@@ -10,7 +10,7 @@ import pandas as pd
 import joblib
 import streamlit as st
 
-MODEL_PATH = os.environ.get("MODEL_PATH", "meilleur_modele.joblib")
+MODEL_PATH = os.environ.get("MODEL_PATH", "meilleur_modelee.joblib")
 
 HOME = ["RENT", "MORTGAGE", "OWN", "OTHER"]
 INTENT = ["PERSONAL", "EDUCATION", "MEDICAL", "VENTURE", "HOMEIMPROVEMENT", "DEBTCONSOLIDATION"]

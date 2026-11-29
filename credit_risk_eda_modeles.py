@@ -463,7 +463,7 @@ best_name = res["AUC CV (moy.)"].idxmax()
 print("Meilleur modèle (AUC CV) :", best_name)
 print(res.loc[best_name])
 print("\nMeilleur sur AUC test    :", res["AUC test"].idxmax())
-joblib.dump(models[best_name], "meilleur_modele.joblib")
+joblib.dump(models[best_name], "meilleur_modelee.joblib")
 print("Modèle sauvegardé : meilleur_modele.joblib")
 
 # %% Courbe de calibration + découpage en classes de risque (aide à la décision)
